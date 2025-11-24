@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-dcxzym(+fqurbr7#l=j!ejelle=^!==cfttacb%lcc6kgk$+gf'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = []       #<---------------------------
 # Application definition
@@ -35,8 +35,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'tienda',                  # 👈 NUESTRA APP
-    'crispy_forms',            # 👈 Crispy Forms
+    'tienda',                  #  NUESTRA APP
+    'crispy_forms',            #  Crispy Forms
     'crispy_bootstrap5',
 ]
 CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap5"
@@ -79,7 +79,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql', # Motor MySQL
         'NAME': 'tienda_db',                  # Nombre de la DB
         'USER': 'root',                       # Tu usuario de MySQL
-        'PASSWORD': '',            # ⚠️ CAMBIA ESTO por tu contraseña real
+        'PASSWORD': 'jojo',            #  CAMBIA ESTO por tu contraseña real
         'HOST': '127.0.0.1',                  # Dirección del servidor   pythonanywhere <----------------------------
         'PORT': '3306',                       # Puerto
         'OPTIONS': {
